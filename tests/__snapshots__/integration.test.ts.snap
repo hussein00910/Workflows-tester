@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`runValidation integration > matches the expected verdict and issue ids for cyclic-no-exit.json 1`] = `
+{
+  "issueIds": [
+    "infinite-loop",
+  ],
+  "verdict": "has-issues",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for dangling-connection.json 1`] = `
+{
+  "issueIds": [
+    "dangling-connection-target",
+  ],
+  "verdict": "has-issues",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for disconnected-node.json 1`] = `
+{
+  "issueIds": [
+    "isolated-node",
+  ],
+  "verdict": "ready",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for duplicate-names.json 1`] = `
+{
+  "issueIds": [
+    "duplicate-node-name",
+  ],
+  "verdict": "has-issues",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for malformed.txt 1`] = `
+{
+  "issueIds": [
+    "invalid-json",
+  ],
+  "verdict": "has-issues",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for missing-trigger.json 1`] = `
+{
+  "issueIds": [
+    "no-trigger-node",
+    "unreachable-node",
+    "unreachable-node",
+  ],
+  "verdict": "has-issues",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for valid-simple.json 1`] = `
+{
+  "issueIds": [],
+  "verdict": "ready",
+}
+`;
+
+exports[`runValidation integration > matches the expected verdict and issue ids for valid-with-loop.json 1`] = `
+{
+  "issueIds": [
+    "loop-detected",
+  ],
+  "verdict": "ready",
+}
+`;

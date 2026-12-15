@@ -1,0 +1,237 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+.app-header h1 {
+  font-size: 28px;
+  margin: 8px 0 24px;
+  text-align: center;
+}
+
+.framing-copy {
+  color: var(--text);
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.dropzone-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.dropzone:hover,
+.dropzone:focus-visible {
+  border-color: var(--accent-border);
+}
+
+.dropzone--active {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.dropzone-or {
+  margin: 8px 0;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.dropzone button {
+  font: inherit;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.reject-message {
+  margin-top: 12px;
+  color: var(--error);
+  font-size: 14px;
+  text-align: center;
+}
+
+.validating-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 64px 0;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.verdict-banner {
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.verdict-banner--ready {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.verdict-banner--has-issues {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.verdict-banner h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.verdict-banner p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.issue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.issue-group {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 12px;
+}
+
+.issue-group summary {
+  cursor: pointer;
+  padding: 8px 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.issue-group--error summary {
+  color: var(--error);
+}
+
+.issue-group--warning summary {
+  color: var(--warning);
+}
+
+.issue-group--info summary {
+  color: var(--info);
+}
+
+.issue-group ul {
+  margin: 0 0 8px;
+  padding-left: 20px;
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.issue-group li {
+  margin-bottom: 6px;
+}
+
+.no-issues {
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.node-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.node-table th,
+.node-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.node-type {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text);
+}
+
+.node-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  border: 1px solid var(--border);
+}
+
+.badge--trigger {
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+.badge--reachable {
+  color: var(--success);
+}
+
+.badge--unreachable {
+  color: var(--warning);
+}
+
+.badge--disabled {
+  color: var(--text);
+}
+
+.badge--has-credentials {
+  color: var(--info);
+}
+
+.badge--unrecognized-type {
+  color: var(--warning);
+}
+
+.upload-another {
+  font: inherit;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+}
